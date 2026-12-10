@@ -26,8 +26,8 @@ class Solution(object):
 			idx[a] = -1
 
 		res = [-1 for _ in range(len(nums))]
-		for n, i in idx.items():
-			if i != -1:
-				res[i] = n
+		for n in idx:
+			if idx[n] != -1:
+				res[idx[n]] = n
 
 		return res
