@@ -12,4 +12,4 @@ class Solution:
 		statuses = {each}
 		for i in range(m):
 			statuses = {stat ^ each for stat in statuses} | {stat ^ even for stat in statuses} | {stat ^ odd for stat in statuses} | {stat ^ threek for stat in statuses} 
-		return statuses
+		return len(statuses)
